@@ -60,14 +60,14 @@ I learn best by building. Most of my projects are experiments where I apply new 
 <div align="center">
   <h3 align="center">
     <img src="assets/github-white.svg" width="18"/> 
-    Github status</h3>
+    GitHub Stats</h3>
   <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=omarcelodev&theme=holi-theme" alt="GitHub Streak" /></a>
 </div>
 
 <div align="center">
   <h3 align="center">
      <img src="assets/stack-white.svg" width="18"/> 
-    My Stacks</h3>
+    Tech Stacks</h3>
 
   <p align="center">
   <a href="https://skillicons.dev">
