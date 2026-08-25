@@ -67,7 +67,7 @@ I learn best by building. Most of my projects are experiments where I apply new 
 <div align="center">
   <h3 align="center">
      <img src="assets/stack-white.svg" width="18"/> 
-    Minhas Stacks</h3>
+    My Stacks</h3>
 
   <p align="center">
   <a href="https://skillicons.dev">
