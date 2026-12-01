@@ -11,7 +11,7 @@
 </p>
 
 <div align="left">
-  <img align="left" src="Hollow Knight.gif" width="300"/>
+  <img align="left" src="assets/Grimm-Avalon-HD.gif" width="300"/>
 
 <h3 align="center">About Me</h3>
 
