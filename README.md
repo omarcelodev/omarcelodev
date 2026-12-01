@@ -11,7 +11,7 @@
 </p>
 
 <div align="left">
-  <img align="left" src="assets/Grimm-Avalon-HD.gif" width="250"/>
+  <img align="left" src="assets/Grimm-Avalon-HD.gif" width="200"/>
 
 <h3 align="center">About Me</h3>
 
