@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=omarcelodev&color=000000&style=for-the-badge&base=1000"/>
-  
-  <img src="https://img.shields.io/github/stars/omarcelodev?color=000000&labelColor=FFFFFF&style=for-the-badge&logo=github&logoColor=black"/>
-  
-  <img src="https://img.shields.io/github/followers/omarcelodev?color=000000&style=for-the-badge"/>
+  <img src="https://komarev.com/ghpvc/?username=omarcelodev&color=780D20&style=for-the-badge&base=1000" alt="Profile Views"/>
+
+  <img src="https://img.shields.io/github/stars/omarcelodev?color=780D20&labelColor=303030&style=for-the-badge&logo=github&logoColor=E5DFD3" alt="GitHub Stars"/>
+
+  <img src="https://img.shields.io/github/followers/omarcelodev?color=780D20&labelColor=303030&style=for-the-badge&logo=github&logoColor=E5DFD3" alt="GitHub Followers"/>
 </p>
 
 <div align="left">
@@ -15,16 +15,14 @@
 
 <h3 align="center">About Me</h3>
 
-I'm a `Software Engineering` student at `Centro Universitário de Goiás (UniGoiás)`, focused on building a strong foundation in software development.
-My main focus is `backend development`, especially with `Java, Spring Boot and PostgreSQL`. I'm currently deepening my knowledge of software architecture, testing, security, performance, and scalable systems as I progress as a developer.
+I'm a `Backend Developer` from Brazil with a strong interest in software architecture, automation, infrastructure, and Linux.
+I work primarily with `Java, Spring Boot, Python and PostgreSQL`, building systems and exploring how software behaves beneath the surface — from application logic and databases to the infrastructure that keeps everything running.
 
-I also have a strong interest in `Artificial Intelligence` and enjoy exploring how AI can be integrated into software — from LLM-powered automation to computer vision and neural networks.
-I learn best by building. Most of my projects are experiments where I apply new concepts, understand how things work under the hood, and gradually improve the way I design software.
+I'm also interested in `Artificial Intelligence`, computer vision, cybersecurity, and open-source technologies.
+I enjoy understanding how things work, questioning existing solutions, and building my own whenever possible. For me, programming is as much about curiosity as it is about solving problems.
 </div>
 
 <br clear="left"/>
-
-
 
 <div align="left">
     <img align="right" src="assets/Pokemon2.gif" width="200"/>
@@ -34,11 +32,12 @@ I learn best by building. Most of my projects are experiments where I apply new 
   Beyond Code
 </h3> 
 
-⬛ Music is a big part of my life — especially Rock, MPB, and Neo-Soul<br>
-⬜ Currently exploring philosophy as a hobby<br>
-⬛ Fan of games, movies, and TV series<br>
-⬜ Always looking for something new to learn and put into practice<br>
-⬛ Interested in photography and cinema<br>
+🟥 Music — guitar, Rock, MPB and Neo-Soul.<br>
+⬛ Literature, philosophy, physics and science.<br>
+🟥 Cinema, photography and visual storytelling.<br>
+⬛ Gaming, tabletop RPGs and fictional worlds.<br>
+🟥 Swimming, traveling and exploring new places.<br>
+⬛ A particular appreciation for rainy days, cold weather and quiet moments.<br>
 
 <div align = "center">
   
@@ -58,23 +57,22 @@ I learn best by building. Most of my projects are experiments where I apply new 
 <br clear="left"/>
 
 <div align="center">
-  <h3 align="center">
-    <img src="assets/github-white.svg" width="18"/> 
-    GitHub Stats</h3>
-  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=omarcelodev&theme=holi-theme" alt="GitHub Streak" /></a>
+  <h3>
+    <img src="assets/github-white.svg" width="18"/>
+    GitHub Stats
+  </h3>
+
+  <a href="https://git.io/streak-stats">
+    <img src="https://streak-stats.demolab.com?user=omarcelodev&background=0E080A&border=780D20&stroke=303030&ring=A62632&fire=E05260&currStreakNum=E5DFD3&sideNums=E5DFD3&currStreakLabel=E05260&sideLabels=E5DFD3&dates=909090" alt="GitHub Streak"/>
+  </a>
 </div>
 
 <div align="center">
-  <h3 align="center">
-     <img src="assets/stack-white.svg" width="18"/> 
-    Tech Stacks</h3>
-
-  <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,spring,python,c,mysql,postgres" /> <br>
-    <img src="https://skillicons.dev/icons?i=git,github,linux,docker,maven" /> <br>
-    <img src="https://skillicons.dev/icons?i=opencv,tensorflow,sklearn" /> <br>
-  </a>
-  </p>
-
+  <h3>
+    <img src="assets/stack-white.svg" width="18"/>
+    Tech Stack
+  </h3>
+  <img src="https://skillicons.dev/icons?i=java,spring,python,c,postgres,mysql&theme=dark"/> <br>
+  <img src="https://skillicons.dev/icons?i=linux,docker,git,github,maven,bash&theme=dark"/><br>
+  <img src="https://skillicons.dev/icons?i=opencv,tensorflow,sklearn&theme=dark"/><br>
 </div>
